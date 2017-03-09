@@ -5,7 +5,7 @@
   * [Gradle](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#gradle)  
   * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#jar-file)
   * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#git)
-* [How It Works]()
+* [How It Works](https://github.com/MatteoJoliveau/PlugFace/wiki/How-It-Works)
   * [Plugin]()
   * [PluginManager]()
   * [PlugfaceContext]()
