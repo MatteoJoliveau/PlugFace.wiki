@@ -2,9 +2,9 @@ There are many ways to download and start using PlugFace in your application.
 The easiest one is using a build management tool like **Maven** or **Gradle**.
 
 * Downloads
-  * [Build Systems](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#build-systems)  
-  * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#jar-file)
-  * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#git)
+  * [Build Systems](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#build-systems)  
+  * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#jar-file)
+  * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#git)
 
 ***
 ### Build Systems
