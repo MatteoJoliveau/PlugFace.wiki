@@ -11,7 +11,7 @@
   * [PlugfaceContext]()
   * [PluginConfiguration]()
   * [Extensions]()
-  * [Plugin Sandbox]()
+  * [Plugin Sandbox](https://github.com/MatteoJoliveau/PlugFace/wiki/Plugin-Sandbox)
 * [Contribution Guide]()
   
   
