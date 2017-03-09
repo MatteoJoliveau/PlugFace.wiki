@@ -1,4 +1,4 @@
-# WELCOME TO PLUGFACE WIKI
+# WELCOME TO PLUGFACE
 
 PlugFace is the next generation framework for Java modular applications, capable of turning a clunky software into an agile, hot swappable app. It features a lightweight core (20 KB as of 0.2.0) and agnostic API, plugin autodiscovery, centralized context management and simple API extension through annotations.
 
