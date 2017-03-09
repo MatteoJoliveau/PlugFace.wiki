@@ -18,6 +18,7 @@ A plugin can be retrieved from the context through its name, which has hopefully
 The plugin name is also used to execute extension methods, since it is required to retrieve the target plugin from the context.
 
 #### Sandbox and Plugin Permissions
+TODO
 
 #### Extensions
 Many applications needs their plugins to do more than just run on their own. They may need them to implement a particular API to execute specific tasks, but distributing an application SDK is not always something practical.  
