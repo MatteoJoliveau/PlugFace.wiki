@@ -12,7 +12,7 @@
   * [Plugin Manager](https://github.com/MatteoJoliveau/PlugFace/wiki/Plugin-Manager)
   * [Plugface Context](https://github.com/MatteoJoliveau/PlugFace/wiki/PlugFace-Context)
   * [Plugin Configuration]()
-  * [Extensions]()
+  * [Extensions](https://github.com/MatteoJoliveau/PlugFace/wiki/Extensions)
   * [Plugin Sandbox](https://github.com/MatteoJoliveau/PlugFace/wiki/Plugin-Sandbox)
 * [Contribution Guide]()
   
