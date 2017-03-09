@@ -1,0 +1,17 @@
+* [Home](https://github.com/MatteoJoliveau/PlugFace/wiki)
+* [Getting Started](https://github.com/MatteoJoliveau/PlugFace/wiki/Getting-Started)
+* [Download](https://github.com/MatteoJoliveau/PlugFace/wiki/Download)
+  * [Maven](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#maven)  
+  * [Gradle](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#gradle)  
+  * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#jar-file)
+  * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#git)
+* [How It Works]()
+  * [Plugin]()
+  * [PluginManager]()
+  * [PlugfaceContext]()
+  * [PluginConfiguration]()
+  * [Extensions]()
+  * [Plugin Sandbox]()
+* [Contribution Guide]()
+  
+  
