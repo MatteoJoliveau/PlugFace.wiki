@@ -1,5 +1,7 @@
 * [Home](https://github.com/MatteoJoliveau/PlugFace/wiki)
 * [Getting Started](https://github.com/MatteoJoliveau/PlugFace/wiki/Getting-Started)
+  * [Applications Quickstart](https://github.com/MatteoJoliveau/PlugFace/wiki/Getting-Started#applications-quickstart)
+  * [Plugins Quickstart](https://github.com/MatteoJoliveau/PlugFace/wiki/Getting-Started#plugins-quickstart)
 * [Download](https://github.com/MatteoJoliveau/PlugFace/wiki/Download)
   * [Maven](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#maven)  
   * [Gradle](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#gradle)  
