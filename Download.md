@@ -1,7 +1,13 @@
 There are many ways to download and start using PlugFace in your application. 
 The easiest one is using a build management tool like **Maven** or **Gradle**.
+
+* Downloads
+  * [Build Systems](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#build-systems)  
+  * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#jar-file)
+  * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/_new#git)
+
 ***
-### Build arctifact
+### Build Systems
 
 PlugFace is accessible from a Nexus repository and is available in both `RELEASE` and `SNAPSHOT` versions.
 
