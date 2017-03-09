@@ -9,6 +9,8 @@ PlugFace is the next generation framework for Java modular applications, capable
 * A sandbox that encloses plugins in a safe zone without permission to access the real world.
 * A permission system to grant extra functionalities to plugins, such as reading and writing files or accessing the network.
 * An expansion mechanism to extend the API in a per-application base, without the need to download additional SDKs or libraries.
-
 ***
+
+## Roadmap
+Follow future developments with our [roadmap](https://github.com/MatteoJoliveau/PlugFace/projects), and suggest new features by opening an [issue](https://github.com/MatteoJoliveau/PlugFace/issues).
 
