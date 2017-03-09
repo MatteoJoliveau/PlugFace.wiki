@@ -2,12 +2,13 @@ There are many ways to download and start using PlugFace in your application.
 The easiest one is using a build management tool like **Maven** or **Gradle**.
 
 * Downloads
-  * [Build Systems](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#build-systems)  
+  * [Maven](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#maven)  
+  * [Gradle](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#gradle)  
   * [Jar File](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#jar-file)
   * [Git](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#git)
 
 ***
-### Build Systems
+### Maven
 
 PlugFace is accessible from a Nexus repository and is available in both `RELEASE` and `SNAPSHOT` versions.
 
@@ -49,6 +50,8 @@ Then add your dependency as usual:
     <version>${snapshot.version}</version>
 </dependency>
 ```
+***
+### Gradle
 
 For Gradle, add the following lines to `build.gradle`:
 ```gradle
@@ -64,6 +67,20 @@ dependencies {
     compile 'com.matteojoliveau.plugface:plugface-core:$RELEASEVERSION'
 }
 ```
+
+And for snapshots:
+```gradle
+repositories {
+    maven {
+        url "https://nexus.matteojoliveau.com/repository/maven-snapshots/"
+    }
+}
+
+dependencies {
+    compile 'com.matteojoliveau.plugface:plugface-core:$SNAPSHOTVERSION'
+}
+```
+
 ***
 ### Jar File
 PlugFace can also be downloaded from the GitHub [Release page ](https://github.com/MatteoJoliveau/PlugFace/releases).  
