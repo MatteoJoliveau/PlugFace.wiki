@@ -7,7 +7,7 @@ It's really easy to import PlugFace in your application and start using plugins.
 ***WARNING*** PlugFace is **NOT** to be considered production ready until 1.0.0-RELEASE comes out.
 
 ***
-### Application Quickstart
+### Applications Quickstart
 To use PlugFace you will only need three things:  
 
 1. A `PluginManager` that will manage (duh) your interactions with the plugins;  
@@ -45,7 +45,7 @@ The `manager` then proceeds to load all the plugins in the folder that are then 
 
 Thats it! PlugFace is running and your plugins are ready to be loaded!
 ***
-### Plugin Quickstart
+### Plugins Quickstart
 
 A plugin is a Java application that can be loaded and managed by PlugFace. You can do whatever you like in your plugin, have as many classes, packages and dependencies that you like and be as big as you want. There are only three important things that a plugin must respect:  
 * It must have a class implementing the `Plugin` interface. This will be the main entrypoint for the application to register and manage the plugin.
