@@ -8,7 +8,7 @@ It's really easy to import PlugFace in your application and start using plugins.
 
 ***
 ### Applications Quickstart
-To use PlugFace you will only need three things:  
+To use PlugFace in your application you will only need three things:  
 
 1. A `PluginManager` that will manage (duh) your interactions with the plugins;  
 2. A `PlugfaceContext` to manage your loaded plugins and managers;  
