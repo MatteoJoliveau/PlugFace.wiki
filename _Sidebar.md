@@ -14,6 +14,7 @@
   * [Plugin Configuration]()
   * [Extensions](https://github.com/MatteoJoliveau/PlugFace/wiki/Extensions)
   * [Plugin Sandbox](https://github.com/MatteoJoliveau/PlugFace/wiki/Plugin-Sandbox)
-* [Contribution Guide]()
+* [Contribution Guide](https://github.com/MatteoJoliveau/PlugFace/wiki/Contribution Guide)
+* [Contacts](https://github.com/MatteoJoliveau/PlugFace/wiki/Contacts)
   
   
