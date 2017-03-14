@@ -8,6 +8,5 @@ If you are willing to help, there are many things that you can do!
 **If you want to develop the change or feature yourself**, [clone](https://github.com/MatteoJoliveau/PlugFace/wiki/Download#git) the repository on your local machine, make your modifications, than submit a [Pull Request](https://github.com/MatteoJoliveau/PlugFace/pulls). If it is valid, it will be merged in the mainline and planned for a future release.
 
 **If you want to contribute to this Wiki or in general to the documentation**, contact a dev in the [contact section](https://github.com/MatteoJoliveau/PlugFace/wiki/Contacts) and ask him. It will add you to the collaborators if he approves.
-
-Thank you for your precious help, and welcome to the PlugFace family!
-- Matteo Joliveau
+> Thank you for your precious help, and welcome to the PlugFace family!  
+> *Matteo Joliveau*
