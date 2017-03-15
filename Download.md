@@ -6,20 +6,10 @@ The easiest one is using a build management tool like **Maven** or **Gradle**.
 
 PlugFace is accessible from a Nexus repository and is available in both `RELEASE` and `SNAPSHOT` versions.
 
-To download the latest stable release in Maven, add the following snippet to the `repositories` section of your `pom.xml` file:
-
-```xml
-<repository>
-    <id>plugface-releases</id>
-    <name>PlugFace Release Repository</name>
-    <url>https://nexus.matteojoliveau.com/repository/maven-releases/</url>
-</repository>
-```
-
-Then add your dependency as usual:
+To download the latest stable release in Maven, add the following snippet to the `<dependencies>` section of your pom.xml:
 ```xml
 <dependency>
-    <groupId>com.matteojoliveau.plugface</groupId>
+    <groupId>org.plugface</groupId>
     <artifactId>plugface-core</artifactId>
     <version>${release.version}</version>
 </dependency>
@@ -39,7 +29,7 @@ To download the latest snapshot in Maven, add the following snippet to your `pom
 Then add your dependency as usual:
 ```xml
 <dependency>
-    <groupId>com.matteojoliveau.plugface</groupId>
+    <groupId>org.plugface</groupId>
     <artifactId>plugface-core</artifactId>
     <version>${snapshot.version}</version>
 </dependency>
@@ -50,15 +40,13 @@ Then add your dependency as usual:
 For Gradle, add the following lines to `build.gradle`:
 ```gradle
 repositories {
-    maven {
-        url "https://nexus.matteojoliveau.com/repository/maven-releases/"
-    }
+    mavenCentral()
 }
 ```
 Then add:
 ```gradle
 dependencies {
-    compile 'com.matteojoliveau.plugface:plugface-core:$RELEASEVERSION'
+    compile 'org.plugface:plugface-core:$RELEASEVERSION'
 }
 ```
 
@@ -71,7 +59,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.matteojoliveau.plugface:plugface-core:$SNAPSHOTVERSION'
+    compile 'org.plugface:plugface-core:$SNAPSHOTVERSION'
 }
 ```
 
