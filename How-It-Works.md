@@ -29,7 +29,7 @@ When loading plugins, if `loadPlugins(boolean autoregister)` is set to `true` th
 This is why PlugFace let plugins run in isolated sandboxes, withouth any permission granted. Plugins can then do their stuff as much as they want, as long as they stay inside the JVM. Trying to perform extra tasks will result in a `SecurityException` being thrown.
 
 But plugins can have good reasons for wanting to do stuff that are secured. Accessing files or the network can be useful for plugins that for instance produce reports and send them to some remote storage, or log to file.  
-PlugFace expose a permission system based around a simple properties file.
+PlugFace expose a permission system based around a simple properties object. A `PluginManager` can use [`setProperties()`](http://plugface.org/apidocs/org/plugface/PluginManager.html#setPermissions-java.util.Properties-)
 
 Let's imagine that we have a plugin called *reportPlugin*, packaged in a *report-plugin-1.0.jar* file, that needs to access a directory `/home/user/reports` to read and write logs.
 In our *permissions.properties* file, that we have passed to the PluginManager, let's define a property:
